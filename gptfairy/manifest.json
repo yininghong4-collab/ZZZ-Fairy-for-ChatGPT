@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Fairy · H.D.D. Terminal",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "Unofficial, locally customizable H.D.D.-inspired interface for ChatGPT.",
   "content_scripts": [
     {
