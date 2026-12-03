@@ -74,3 +74,14 @@ html.cheng-hdd :is(main,[data-cheng-main]) :is([data-testid="composer-background
 html.cheng-hdd :is(main,[data-cheng-main]) :is(textarea,[contenteditable="true"]){color:#f1f0e9!important;caret-color:#fbe12b}
 html.cheng-hdd :is(main,[data-cheng-main]) textarea::placeholder{color:#a9a79e!important}
 html.cheng-hdd :is(main,[data-cheng-main]) [data-cheng-role="user"] :is(.whitespace-pre-wrap,[class*="rounded-3xl"]){color:#171716!important;background:#e4e2d6!important}
+
+/* 0.6.2: white text and ordered rainbow emphasis */
+html.cheng-hdd body,html.cheng-hdd body :is(.light,.dark,[data-theme]){--text-primary:#fff!important;--text-secondary:#fff!important;--text-tertiary:#fff!important;--text-default:#fff!important;--text-muted:#fff!important;color:#fff!important}
+html.cheng-hdd :is(main,[data-cheng-main]) :is(.markdown,[data-message-author-role],p,li,h1,h2,h3,h4,blockquote,td,th,textarea,[contenteditable=true]){color:#fff!important}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,#sidebar,[data-testid=sidebar],aside:has(nav)) :is(a,button,span){color:#fff!important}
+html.cheng-hdd [data-cheng-role=user] :is(.whitespace-pre-wrap,[class*=rounded-3xl]){background:#252523!important;color:#fff!important}
+html.cheng-hdd :is(main,[data-cheng-main]) :is(pre,code,kbd){color:#fff!important;background-color:#252523!important}
+html.cheng-hdd :is(main,[data-cheng-main]) pre code{background:transparent!important}
+html.cheng-hdd .markdown :is(strong,mark,code:not(pre code)){color:var(--fairy-emphasis,#ff626d)!important}
+html.cheng-hdd .markdown mark{background:#242424!important}
+html.cheng-hdd :is(main,[data-cheng-main]) textarea::placeholder{color:#fff!important}
