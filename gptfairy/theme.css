@@ -211,3 +211,10 @@ html.cheng-hdd body [data-fairy-nav="搜索委托"]{--nav-accent:#77bfff}
 html.cheng-hdd body [data-fairy-nav] svg{color:var(--nav-accent)!important;filter:none}
 html.cheng-hdd body [data-fairy-nav]:hover{border-color:var(--nav-accent)!important;background:#29271f!important;color:#fff!important}
 html.cheng-hdd body [data-fairy-nav="菜单"] svg{background:#252a12;border:1px solid #c6e747;border-radius:50%;padding:3px;box-sizing:content-box}
+
+/* 0.7.5: retro return controls */
+html.cheng-hdd body :is(button,a,[role=button]):is([aria-label="Back"],[aria-label="Go back"],[aria-label="返回"],[aria-label="返回上一页"],[data-testid="back-button"]){position:relative;background:#151515!important;color:#ff5838!important;border:2px solid #ff5838!important;border-radius:9px 15px 9px 15px!important;box-shadow:none!important;min-width:32px;min-height:28px}
+html.cheng-hdd body :is(button,a,[role=button]):is([aria-label="Back"],[aria-label="Go back"],[aria-label="返回"],[aria-label="返回上一页"],[data-testid="back-button"]) svg{color:#ff5838!important;stroke-width:2.5}
+html.cheng-hdd body :is(button,a,[role=button]):is([aria-label="Back"],[aria-label="Go back"],[aria-label="返回"],[aria-label="返回上一页"],[data-testid="back-button"]):hover{background:#ff5838!important;color:#111!important}
+html.cheng-hdd body :is(button,a,[role=button]):is([aria-label="Back"],[aria-label="Go back"],[aria-label="返回"],[aria-label="返回上一页"],[data-testid="back-button"]):hover svg{color:#111!important}
+html.cheng-hdd body button:is([aria-label="Close"],[aria-label="关闭"],[aria-label="Cancel"],[aria-label="取消"]){color:#ff5838!important}
