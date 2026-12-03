@@ -115,3 +115,11 @@ html.cheng-hdd #thread-bottom-container::after{animation-direction:reverse}
 @keyframes fairy-film-scroll{to{background-position:30px 0,30px 0}}
 html.cheng-hdd.cheng-no-motion :is(#cheng-masthead,#thread-bottom-container)::after{animation:none!important}
 @media(prefers-reduced-motion:reduce){html.cheng-hdd :is(#cheng-masthead,#thread-bottom-container)::after{animation:none!important}}
+
+/* 0.6.4: cinematic subtitle typography using local system fonts */
+html.cheng-hdd{--ch-body:"Microsoft YaHei UI","Microsoft YaHei","Noto Sans CJK SC","PingFang SC","Segoe UI",sans-serif;--ch-display:"Arial Black","Microsoft YaHei UI","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+html.cheng-hdd body{font-family:var(--ch-body)!important}
+html.cheng-hdd :is(.markdown,.prose,[data-message-author-role],#prompt-textarea){font-family:var(--ch-body)!important;font-weight:600;line-height:1.65}
+html.cheng-hdd :is(.markdown,.prose) :is(h1,h2,h3,h4,strong){font-weight:900!important}
+html.cheng-hdd :is(button,nav a,#cheng-masthead,.cheng-screen-foot){font-family:var(--ch-body)!important;font-weight:700}
+html.cheng-hdd :is(pre,code,kbd){font-family:Consolas,monospace!important;font-weight:500}
