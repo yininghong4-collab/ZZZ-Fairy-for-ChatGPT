@@ -218,3 +218,22 @@ html.cheng-hdd body :is(button,a,[role=button]):is([aria-label="Back"],[aria-lab
 html.cheng-hdd body :is(button,a,[role=button]):is([aria-label="Back"],[aria-label="Go back"],[aria-label="返回"],[aria-label="返回上一页"],[data-testid="back-button"]):hover{background:#ff5838!important;color:#111!important}
 html.cheng-hdd body :is(button,a,[role=button]):is([aria-label="Back"],[aria-label="Go back"],[aria-label="返回"],[aria-label="返回上一页"],[data-testid="back-button"]):hover svg{color:#111!important}
 html.cheng-hdd body button:is([aria-label="Close"],[aria-label="关闭"],[aria-label="Cancel"],[aria-label="取消"]){color:#ff5838!important}
+
+/* 0.7.6 independent film rails and rounded composer */
+html.cheng-hdd{color-scheme:dark!important;--bg-elevated-primary:#171611!important;--bg-elevated-secondary:#25241f!important;--bg-surface:#171611!important}
+html.cheng-hdd body :is(#cheng-masthead,#thread-bottom-container)::after{display:none!important}
+html.cheng-hdd body .fairy-film{position:fixed;z-index:45;height:16px;pointer-events:none;overflow:hidden;background:repeating-linear-gradient(115deg,#202020 0 25px,#777 25px 28px,#202020 28px 32px);border-block:3px dotted #999;box-sizing:border-box;animation:fairy-rail 2s linear infinite}
+#fairy-film-top{top:0}#fairy-film-bottom{bottom:0;animation-direction:reverse!important}
+@keyframes fairy-rail{to{background-position:128px 0}}
+html.cheng-no-motion .fairy-film{animation:none!important}
+@media(prefers-reduced-motion:reduce){.fairy-film{animation:none!important}}
+html.cheng-hdd body #cheng-home{margin-top:64px!important}
+html.cheng-hdd body #cheng-monitor{top:145px!important}
+html.cheng-hdd body :is([data-fairy-shell],[data-fairy-dock],#thread-bottom-container,#thread-bottom){background:#171611!important;background-image:none!important;box-shadow:none!important;outline:none!important}
+html.cheng-hdd body :is([data-fairy-surface],[data-testid="composer-background"],form:has(#prompt-textarea)){background:#25241f!important;border:1px solid #80703b!important;border-radius:28px!important;box-shadow:none!important;outline:none!important;overflow:visible}
+html.cheng-hdd body [data-fairy-shell]{border-radius:0!important}
+html.cheng-hdd body :is([data-fairy-shell],[data-fairy-composer]) :is([class*="bg-white"],[class*="bg-token-composer"]):not([data-fairy-surface]){background-color:transparent!important;box-shadow:none!important}
+html.cheng-hdd body :is(header,nav) :is([class*="bg-white"],[class*="bg-token-bg-primary"],[class*="bg-token-main-surface"]):not([data-fairy-nav]){background-color:#171611!important;box-shadow:none!important}
+html.cheng-hdd body :is(header,[data-cheng-main]) > [class*="gradient"]{background-image:none!important}
+html.cheng-hdd body :is(header,nav) :is(button,a):has([data-fairy-nav]),html.cheng-hdd body :is(header,nav) [data-fairy-nav]{background:#171611!important;border-radius:24px!important;box-shadow:none!important;outline:none!important}
+html.cheng-hdd body #thread-bottom-container{padding-bottom:22px!important}
