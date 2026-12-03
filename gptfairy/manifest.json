@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Fairy · H.D.D. Terminal",
+  "version": "0.6.0",
+  "description": "Unofficial, locally customizable H.D.D.-inspired interface for ChatGPT.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*"
+      ],
+      "css": [
+        "theme.css"
+      ],
+      "js": [
+        "identity.js",
+        "terminal.js",
+        "voice.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Fairy · H.D.D.",
+    "default_popup": "settings.html"
+  },
+  "permissions": [
+    "storage"
+  ]
+}
