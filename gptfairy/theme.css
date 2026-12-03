@@ -136,3 +136,38 @@ html.cheng-hdd #cheng-home .cheng-glass{overflow:hidden}
 html.cheng-hdd [data-cheng-role=assistant]{background:#080808!important;border:1px solid #555!important;border-radius:10px!important;padding:16px!important;margin-block:22px 12px!important}
 html.cheng-hdd [data-cheng-role=assistant] :is(strong,mark,code:not(pre code)){color:var(--fairy-emphasis,#ff626d)!important}
 @media(min-width:900px){html.cheng-hdd :is(main,[data-cheng-main]).cheng-split{--ch-split:clamp(190px,22%,300px);padding-right:var(--ch-split)!important}html.cheng-hdd #cheng-monitor{position:absolute;top:100px;right:12px;width:calc(var(--ch-split) - 24px);z-index:3}html.cheng-hdd .cheng-split>#cheng-masthead{margin-right:calc(-1 * var(--ch-split))}}
+
+/* 0.7.0: original VHS rental shop design system */
+html.cheng-hdd{--rp-yellow:#f5db32;--rp-orange:#ff873d;--rp-green:#c6e747;--rp-blue:#77bfff;--rp-red:#ff6868;--rp-ink:#10100f;--rp-card:#25241f;--rp-edge:#65604c}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar){background:repeating-linear-gradient(0deg,#ffffff05 0 1px,transparent 1px 5px),#171611!important;border-inline-end:4px solid var(--rp-yellow)!important}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) :is(nav a,nav button){border:1px solid #56513e!important;border-radius:5px!important;background:#29271f!important;color:#fff!important;box-shadow:2px 2px #090909!important;margin-block:3px;min-height:32px}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]{border-inline-start:7px solid var(--rp-yellow)!important;background:linear-gradient(90deg,#363020 0 12px,#24231e 12px)!important;padding-inline-start:13px}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]:nth-of-type(3n+2){border-inline-start-color:var(--rp-orange)!important}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]:nth-of-type(3n+3){border-inline-start-color:var(--rp-blue)!important}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) :is(a,button):hover,html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[aria-current="page"]{background:var(--rp-yellow)!important;color:#111!important;border-color:#111!important}
+html.cheng-hdd #cheng-archive{background:var(--rp-yellow)!important;color:#111!important;border:3px solid #111;box-shadow:4px 4px #000;transform:none}
+html.cheng-hdd #cheng-archive :is(b,small,span){color:#111!important}
+html.cheng-hdd #cheng-archive::after{background:repeating-linear-gradient(130deg,#111 0 6px,transparent 6px 12px)}
+html.cheng-hdd :is(main,[data-cheng-main]){background:repeating-linear-gradient(135deg,#ffffff03 0 1px,transparent 1px 6px),#171611!important}
+html.cheng-hdd [data-cheng-role=assistant]{border:2px solid #5a5748!important;border-inline-start:5px solid var(--rp-yellow)!important;box-shadow:4px 4px #080808!important}
+html.cheng-hdd [data-cheng-role=assistant]::before{background:var(--rp-yellow)!important;color:#111!important;border-radius:3px!important}
+html.cheng-hdd [data-cheng-role=user] :is(.whitespace-pre-wrap,[class*="rounded-3xl"]){background:#383020!important;color:#fff!important;border:1px solid #a18a42!important}
+html.cheng-hdd :is([data-testid="composer-background"],[data-fairy-dock],#cheng-controls){border:2px solid #80703b!important;box-shadow:3px 3px #080808!important}
+html.cheng-hdd #cheng-controls button{border-radius:6px;background:#29271f;border-color:#77704d}
+html.cheng-hdd #cheng-controls button:nth-of-type(1) .cheng-btn-icon{color:var(--rp-orange)}
+html.cheng-hdd #cheng-controls button:nth-of-type(2) .cheng-btn-icon{color:var(--rp-red)}
+html.cheng-hdd #cheng-controls button:nth-of-type(3) .cheng-btn-icon{color:var(--rp-green)}
+html.cheng-hdd #cheng-controls button:nth-of-type(4) .cheng-btn-icon{color:var(--rp-blue)}
+html.cheng-hdd #cheng-controls button[aria-pressed=true],html.cheng-hdd #cheng-controls button:hover{background:var(--rp-yellow);color:#111}
+html.cheng-hdd :is([role=menu],[role=listbox]){border:2px solid #8d793b!important;border-radius:6px!important;box-shadow:4px 4px #000!important}
+html.cheng-hdd :is([role=menuitem],[role=option]){border-radius:4px!important}
+html.cheng-hdd :is([data-testid=send-button],[data-testid=composer-plus-btn]){border-color:var(--rp-yellow)!important}
+html.cheng-hdd :is([data-testid=stop-button],[data-testid=stop-generating-button]){border-color:var(--rp-red)!important;color:var(--rp-red)!important}
+html.cheng-hdd .cheng-screen{background:#343025;border-color:#090909;box-shadow:0 0 0 2px #a08c4d,4px 5px #080808}
+html.cheng-hdd .cheng-screen-top{border-bottom:3px solid var(--rp-yellow);margin-bottom:5px}
+html.cheng-hdd .cheng-signal{color:var(--rp-green)}
+html.cheng-hdd #cheng-masthead{border-top:3px solid var(--rp-yellow)}
+html.cheng-hdd :is(.markdown,.prose) a{color:var(--rp-blue)!important}
+html.cheng-hdd :is(.markdown,.prose) :is(th,td){border-color:#645b39!important}
+html.cheng-hdd :is(.markdown,.prose) th{background:#39331f!important;color:#fff!important}
+html.cheng-hdd :is(.markdown,.prose) blockquote{border-inline-start:4px solid var(--rp-orange)!important;background:#29251c!important;padding:8px 12px}
