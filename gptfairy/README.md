@@ -16,3 +16,6 @@ An unofficial, fan-made browser theme for ChatGPT inspired by the visual atmosph
 Settings are stored in browser local extension storage. The content script reads rendered replies for local speech synthesis. No account credentials, external API calls or telemetry are included in this extension. ChatGPT's own normal network activity remains unchanged. The name is a local UI label, not a model or account identity change. Native voice settings are managed by ChatGPT. Auto-read may require a prior user interaction; local voices depend on the operating system. ChatGPT UI changes may break selectors. Tested with a simulated page; live account compatibility is not guaranteed.
 
 中文安装说明见 `安装说明.txt`。
+
+## 0.6.1 compatibility update
+The base theme no longer requires a specific composer or main element to activate. The popup includes a local connection and CSS diagnostic. After updating the downloaded files, reload the unpacked extension and refresh ChatGPT. Live browser compatibility still needs verification.
