@@ -104,3 +104,14 @@ html.cheng-hdd :is(button[data-testid="copy-turn-action-button"],button[data-tes
 html.cheng-hdd :is(button[data-testid$="turn-action-button"]):hover{border-color:#54d9ff!important;color:#79e5ff!important;background:#172733!important}
 html.cheng-hdd button:focus-visible{outline:2px solid #79e5ff!important;outline-offset:2px}
 html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,#sidebar,[data-testid=sidebar]) a:hover{background:#303030!important;color:#fff!important}
+
+/* 0.6.3: original orange cinematic controls and moving filmstrip */
+html.cheng-hdd :is(button[data-testid="voice-mode-button"],button[aria-label="Start voice mode"],button[aria-label="开始语音模式"],button[aria-label="开始语音"],button[aria-label="Start voice"]){background:#101010!important;border:2px solid #ff873d!important;box-shadow:0 0 0 2px #39312b,inset 0 0 0 3px #171717!important}
+html.cheng-hdd :is(button[data-testid="voice-mode-button"],button[aria-label="Start voice mode"],button[aria-label="开始语音模式"],button[aria-label="开始语音"],button[aria-label="Start voice"])::after{border-left-color:#ff873d}
+html.cheng-hdd #cheng-masthead{border-bottom:0;padding-bottom:30px}
+html.cheng-hdd #cheng-masthead::after,html.cheng-hdd #thread-bottom-container::after{content:"";display:block;height:15px;position:absolute;left:0;right:0;bottom:0;pointer-events:none;background:repeating-linear-gradient(90deg,#353535 0 3px,transparent 3px 30px),repeating-linear-gradient(90deg,#111 0 24px,#242424 24px 27px,#111 27px 30px);background-size:30px 100%;border-block:3px dotted #555;box-sizing:content-box;animation:fairy-film-scroll 2s linear infinite}
+html.cheng-hdd #thread-bottom-container{position:relative;padding-bottom:22px}
+html.cheng-hdd #thread-bottom-container::after{animation-direction:reverse}
+@keyframes fairy-film-scroll{to{background-position:30px 0,30px 0}}
+html.cheng-hdd.cheng-no-motion :is(#cheng-masthead,#thread-bottom-container)::after{animation:none!important}
+@media(prefers-reduced-motion:reduce){html.cheng-hdd :is(#cheng-masthead,#thread-bottom-container)::after{animation:none!important}}
