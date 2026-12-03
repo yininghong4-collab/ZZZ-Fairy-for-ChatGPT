@@ -200,3 +200,14 @@ html.cheng-hdd body :is(#stage-sidebar,#stage-slideover-sidebar,#sidebar,[data-t
 html.cheng-hdd body :is(main,[data-cheng-main]) header{box-shadow:none!important;background-image:none!important}
 html.cheng-hdd body #prompt-textarea:focus-visible{outline:none!important}
 html.cheng-hdd body [data-fairy-surface]:focus-within{border-color:#f5db32!important}
+
+/* 0.7.4 commission navigation */
+html.cheng-hdd [data-fairy-label]{font-size:0!important}
+html.cheng-hdd [data-fairy-label]::after{content:attr(data-fairy-label);font:800 13px/1.4 var(--ch-body);color:inherit}
+html.cheng-hdd body [data-fairy-nav]{--nav-accent:#f5db32;background:#141414!important;color:#fff!important;border:1px solid #706c54!important;border-radius:24px!important;box-shadow:none!important}
+html.cheng-hdd body [data-fairy-nav="开始新委托"]{--nav-accent:#ff9b42}
+html.cheng-hdd body [data-fairy-nav="委托"],html.cheng-hdd body [data-fairy-nav="菜单"]{--nav-accent:#c6e747}
+html.cheng-hdd body [data-fairy-nav="搜索委托"]{--nav-accent:#77bfff}
+html.cheng-hdd body [data-fairy-nav] svg{color:var(--nav-accent)!important;filter:none}
+html.cheng-hdd body [data-fairy-nav]:hover{border-color:var(--nav-accent)!important;background:#29271f!important;color:#fff!important}
+html.cheng-hdd body [data-fairy-nav="菜单"] svg{background:#252a12;border:1px solid #c6e747;border-radius:50%;padding:3px;box-sizing:content-box}
