@@ -19,3 +19,8 @@ Settings are stored in browser local extension storage. The content script reads
 
 ## 0.6.1 compatibility update
 The base theme no longer requires a specific composer or main element to activate. The popup includes a local connection and CSS diagnostic. After updating the downloaded files, reload the unpacked extension and refresh ChatGPT. Live browser compatibility still needs verification.
+
+## 0.6.4
+Cinematic typography using local system fonts, orange voice control, animated filmstrip borders, white text and rainbow emphasis. Browser compatibility remains under testing.
+
+To update an unpacked installation, extract the latest repository ZIP, copy the contents of its gptfairy folder over the existing local gptfairy folder, reload the extension at chrome://extensions/ and refresh ChatGPT. Keep the original installation path to retain local settings where possible.
