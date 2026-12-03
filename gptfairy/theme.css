@@ -179,3 +179,13 @@ html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar
 html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]:nth-of-type(3n+3)::before{background:linear-gradient(90deg,#77bfff 0 9px,#29271f 9px)}
 html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]:is(:hover,[aria-current="page"])::before{background:#f5db32!important}
 html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]:is(:hover,[aria-current="page"]) :is(span,div){color:#111!important}
+
+/* 0.7.2: diagonal moving film and player dialogue */
+html.cheng-hdd :is(#cheng-masthead,#thread-bottom-container)::after{background:repeating-linear-gradient(115deg,transparent 0 23px,#555 23px 26px,transparent 26px 32px),repeating-linear-gradient(115deg,#777 0 5px,transparent 5px 13px) top/100% 3px repeat-x,repeating-linear-gradient(115deg,#777 0 5px,transparent 5px 13px) bottom/100% 3px repeat-x,#111!important;border:0!important;height:18px;animation:fairy-diagonal-film 3s linear infinite}
+@keyframes fairy-diagonal-film{to{background-position:416px 0,416px 0,416px 100%,0 0}}
+html.cheng-hdd #thread-bottom-container::after{animation-direction:reverse}
+html.cheng-hdd.cheng-no-motion :is(#cheng-masthead,#thread-bottom-container)::after{animation:none!important}
+@media(prefers-reduced-motion:reduce){html.cheng-hdd :is(#cheng-masthead,#thread-bottom-container)::after{animation:none!important}}
+html.cheng-hdd [data-cheng-role=user]{position:relative;isolation:isolate;margin-block:20px 12px;color:#fff!important}
+html.cheng-hdd [data-cheng-role=user] :is(.whitespace-pre-wrap,[class*="rounded-3xl"]){position:relative;background:#28251c!important;color:#fff!important;border:1px solid #f5db32!important;border-inline-end:6px solid #f5db32!important;border-radius:3px!important;box-shadow:3px 4px #080808!important;padding:12px 18px!important;font-weight:700}
+html.cheng-hdd [data-cheng-role=user]::before{content:"代理人 / PROXY";display:table;margin:0 8px 5px auto;padding:4px 14px;background:#f5db32;color:#111;font:900 italic 12px var(--ch-body);transform:skewX(-12deg)}
