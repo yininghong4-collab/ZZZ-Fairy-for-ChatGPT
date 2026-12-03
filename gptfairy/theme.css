@@ -171,3 +171,11 @@ html.cheng-hdd :is(.markdown,.prose) a{color:var(--rp-blue)!important}
 html.cheng-hdd :is(.markdown,.prose) :is(th,td){border-color:#645b39!important}
 html.cheng-hdd :is(.markdown,.prose) th{background:#39331f!important;color:#fff!important}
 html.cheng-hdd :is(.markdown,.prose) blockquote{border-inline-start:4px solid var(--rp-orange)!important;background:#29251c!important;padding:8px 12px}
+
+/* 0.7.1: angled VHS spine cards, horizontal readable labels */
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]{position:relative;isolation:isolate;background:transparent!important;border:0!important;box-shadow:none!important;padding-inline:18px 12px;min-height:36px;margin-block:5px;overflow:visible}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]::before{content:"";position:absolute;inset:2px 5px;z-index:-1;transform:skewX(-12deg);background:linear-gradient(90deg,#f5db32 0 9px,#29271f 9px 78%,#363229 78%);border:1px solid #80734a;box-shadow:2px 3px #090909;pointer-events:none}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]:nth-of-type(3n+2)::before{background:linear-gradient(90deg,#ff873d 0 9px,#29271f 9px)}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]:nth-of-type(3n+3)::before{background:linear-gradient(90deg,#77bfff 0 9px,#29271f 9px)}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]:is(:hover,[aria-current="page"])::before{background:#f5db32!important}
+html.cheng-hdd :is(#stage-sidebar,#stage-slideover-sidebar,[data-testid="sidebar"],#sidebar) a[href^="/c/"]:is(:hover,[aria-current="page"]) :is(span,div){color:#111!important}
