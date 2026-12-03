@@ -189,3 +189,14 @@ html.cheng-hdd.cheng-no-motion :is(#cheng-masthead,#thread-bottom-container)::af
 html.cheng-hdd [data-cheng-role=user]{position:relative;isolation:isolate;margin-block:20px 12px;color:#fff!important}
 html.cheng-hdd [data-cheng-role=user] :is(.whitespace-pre-wrap,[class*="rounded-3xl"]){position:relative;background:#28251c!important;color:#fff!important;border:1px solid #f5db32!important;border-inline-end:6px solid #f5db32!important;border-radius:3px!important;box-shadow:3px 4px #080808!important;padding:12px 18px!important;font-weight:700}
 html.cheng-hdd [data-cheng-role=user]::before{content:"代理人 / PROXY";display:table;margin:0 8px 5px auto;padding:4px 14px;background:#f5db32;color:#111;font:900 italic 12px var(--ch-body);transform:skewX(-12deg)}
+
+/* 0.7.3 seamless composer surfaces */
+html.cheng-hdd,html.cheng-hdd body,html.cheng-hdd body :is(.light,.dark,[data-theme]){--surface-primary:#171611!important;--surface-secondary:#25241f!important;--composer-surface:#25241f!important;--main-surface-primary:#171611!important;--sidebar-surface-primary:#171611!important}
+html.cheng-hdd body :is(#thread-bottom,#thread-bottom-container,[data-testid="composer-footer"],[data-fairy-dock],[data-fairy-shell]){background:#171611!important;background-image:none!important;border:0!important;outline:0!important;box-shadow:none!important}
+html.cheng-hdd body [data-fairy-composer]{background:transparent!important;background-image:none!important;border:0!important;outline:0!important;box-shadow:none!important;color:#fff!important}
+html.cheng-hdd body [data-fairy-surface]{background:#25241f!important;background-image:none!important;border:1px solid #80703b!important;border-radius:24px!important;outline:0!important;box-shadow:none!important;color:#fff!important}
+html.cheng-hdd body :is([data-fairy-shell],[data-fairy-dock],[data-fairy-composer]):not(#thread-bottom-container)::before,html.cheng-hdd body :is([data-fairy-shell],[data-fairy-dock],[data-fairy-composer]):not(#thread-bottom-container)::after{background:none!important;box-shadow:none!important;border:0!important}
+html.cheng-hdd body :is(#stage-sidebar,#stage-slideover-sidebar,#sidebar,[data-testid=sidebar]){box-shadow:none!important}
+html.cheng-hdd body :is(main,[data-cheng-main]) header{box-shadow:none!important;background-image:none!important}
+html.cheng-hdd body #prompt-textarea:focus-visible{outline:none!important}
+html.cheng-hdd body [data-fairy-surface]:focus-within{border-color:#f5db32!important}
