@@ -219,7 +219,7 @@ html.cheng-hdd body :is(button,a,[role=button]):is([aria-label="Back"],[aria-lab
 html.cheng-hdd body :is(button,a,[role=button]):is([aria-label="Back"],[aria-label="Go back"],[aria-label="返回"],[aria-label="返回上一页"],[data-testid="back-button"]):hover svg{color:#111!important}
 html.cheng-hdd body button:is([aria-label="Close"],[aria-label="关闭"],[aria-label="Cancel"],[aria-label="取消"]){color:#ff5838!important}
 
-/* 0.7.6 independent film rails and rounded composer */
+/* 0.8.0 terminal surfaces */
 html.cheng-hdd{color-scheme:dark!important;--bg-elevated-primary:#171611!important;--bg-elevated-secondary:#25241f!important;--bg-surface:#171611!important}
 html.cheng-hdd body :is(#cheng-masthead,#thread-bottom-container)::after{display:none!important}
 html.cheng-hdd body .fairy-film{position:fixed;z-index:45;height:16px;pointer-events:none;overflow:hidden;background:repeating-linear-gradient(115deg,#202020 0 25px,#777 25px 28px,#202020 28px 32px);border-block:3px dotted #999;box-sizing:border-box;animation:fairy-rail 2s linear infinite}
@@ -227,13 +227,91 @@ html.cheng-hdd body .fairy-film{position:fixed;z-index:45;height:16px;pointer-ev
 @keyframes fairy-rail{to{background-position:128px 0}}
 html.cheng-no-motion .fairy-film{animation:none!important}
 @media(prefers-reduced-motion:reduce){.fairy-film{animation:none!important}}
-html.cheng-hdd body #cheng-home{margin-top:64px!important}
-html.cheng-hdd body #cheng-monitor{top:145px!important}
 html.cheng-hdd body :is([data-fairy-shell],[data-fairy-dock],#thread-bottom-container,#thread-bottom){background:#171611!important;background-image:none!important;box-shadow:none!important;outline:none!important}
-html.cheng-hdd body :is([data-fairy-surface],[data-testid="composer-background"],form:has(#prompt-textarea)){background:#25241f!important;border:1px solid #80703b!important;border-radius:28px!important;box-shadow:none!important;outline:none!important;overflow:visible}
+html.cheng-hdd body :is([data-fairy-surface]){background:#25241f!important;border:1px solid #80703b!important;border-radius:28px!important;box-shadow:none!important;outline:none!important;overflow:visible}
 html.cheng-hdd body [data-fairy-shell]{border-radius:0!important}
 html.cheng-hdd body :is([data-fairy-shell],[data-fairy-composer]) :is([class*="bg-white"],[class*="bg-token-composer"]):not([data-fairy-surface]){background-color:transparent!important;box-shadow:none!important}
 html.cheng-hdd body :is(header,nav) :is([class*="bg-white"],[class*="bg-token-bg-primary"],[class*="bg-token-main-surface"]):not([data-fairy-nav]){background-color:#171611!important;box-shadow:none!important}
 html.cheng-hdd body :is(header,[data-cheng-main]) > [class*="gradient"]{background-image:none!important}
 html.cheng-hdd body :is(header,nav) :is(button,a):has([data-fairy-nav]),html.cheng-hdd body :is(header,nav) [data-fairy-nav]{background:#171611!important;border-radius:24px!important;box-shadow:none!important;outline:none!important}
 html.cheng-hdd body #thread-bottom-container{padding-bottom:22px!important}
+
+/* Local wallpaper shared by the home and conversation views. */
+html.cheng-hdd body [data-cheng-main] {
+  --fairy-wallpaper: repeating-linear-gradient(135deg, #ffda7010 0 1px, transparent 1px 9px),
+    linear-gradient(120deg, transparent 0 71%, #e4a92419 71% 72%, transparent 72% 75%, #e4a92412 75% 83%, transparent 83%),
+    radial-gradient(ellipse at 76% 15%, #3a311e, #211d15 42%, #141311 78%);
+  background: var(--fairy-wallpaper) #141311 !important;
+}
+html.cheng-hdd body [data-cheng-main] #thread {
+  background: transparent !important;
+}
+html.cheng-hdd body #cheng-home {
+  width: min(222px, 76%);
+  margin: 8px auto 14px;
+}
+html.cheng-hdd body #cheng-home .cheng-glass { aspect-ratio: 2.1 / 1; }
+html.cheng-hdd body #cheng-home .cheng-eye { width: 37%; }
+html.cheng-hdd body .cheng-lens { border-width: clamp(5px, .85vw, 12px); }
+html.cheng-hdd body #cheng-monitor {
+  position: fixed;
+  inset: clamp(104px, 19vh, 168px) calc(var(--fairy-right-edge, 0px) + 18px) auto auto;
+  width: clamp(162px, 17vw, 256px);
+}
+@media (min-width: 900px) {
+  html.cheng-hdd body [data-cheng-main].cheng-split {
+    --ch-split: calc(clamp(162px, 17vw, 256px) + 36px);
+  }
+}
+html.cheng-hdd body .fairy-film {
+  height: 14px;
+  border: 0;
+  background:
+    repeating-linear-gradient(90deg, #b49b50 0 5px, transparent 5px 16px) top / auto 2px repeat-x,
+    repeating-linear-gradient(90deg, #b49b50 0 5px, transparent 5px 16px) bottom / auto 2px repeat-x,
+    repeating-linear-gradient(115deg, transparent 0 25px, #c2a34e63 25px 27px, transparent 27px 32px),
+    #1e1a12;
+  opacity: .9;
+}
+@keyframes fairy-rail {
+  to { background-position: 128px 0, 128px 100%, 128px 0, 0 0; }
+}
+html.cheng-hdd body #cheng-masthead { margin-top: 14px; }
+html.cheng-hdd body :is([data-fairy-shell], [data-fairy-dock], #thread-bottom-container, #thread-bottom) {
+  background: transparent !important;
+  border: 0 !important;
+}
+html.cheng-hdd body :is([data-fairy-shell], [data-fairy-dock], #thread-bottom-container, #thread-bottom)::before,
+html.cheng-hdd body :is([data-fairy-shell], [data-fairy-dock], #thread-bottom-container, #thread-bottom)::after {
+  background: none !important;
+  box-shadow: none !important;
+}
+html.cheng-hdd body [data-fairy-surface] {
+  background: #242117 !important;
+  border: 1px solid #a48b40 !important;
+  border-radius: 27px !important;
+  outline: none !important;
+}
+html.cheng-hdd body [data-fairy-surface]:focus-within { border-color: #fbe12b !important; }
+html.cheng-hdd body :is([data-fairy-shell], [data-fairy-dock]) :is([class*="gradient"], [class*="bg-white"]):not([data-fairy-surface]) {
+  background-image: none !important;
+  background-color: transparent !important;
+}
+html.cheng-hdd body :is(#stage-sidebar, #stage-slideover-sidebar, #sidebar, [data-testid="sidebar"]) a[href^="/c/"] {
+  color: #fff !important;
+  font-weight: 800;
+}
+html.cheng-hdd body :is(#stage-sidebar, #stage-slideover-sidebar, #sidebar, [data-testid="sidebar"]) a[href^="/c/"]::before {
+  background: linear-gradient(90deg, var(--fairy-tape-accent, #f5db32) 0 7px, #29251b 7px 82%, #383124 82%) !important;
+}
+html.cheng-hdd body a[href^="/c/"]:nth-of-type(7n+1) { --fairy-tape-accent: #ff626d; }
+html.cheng-hdd body a[href^="/c/"]:nth-of-type(7n+2) { --fairy-tape-accent: #ffaa55; }
+html.cheng-hdd body a[href^="/c/"]:nth-of-type(7n+3) { --fairy-tape-accent: #ffe344; }
+html.cheng-hdd body a[href^="/c/"]:nth-of-type(7n+4) { --fairy-tape-accent: #81e879; }
+html.cheng-hdd body a[href^="/c/"]:nth-of-type(7n+5) { --fairy-tape-accent: #51e2e5; }
+html.cheng-hdd body a[href^="/c/"]:nth-of-type(7n+6) { --fairy-tape-accent: #78a9ff; }
+html.cheng-hdd body a[href^="/c/"]:nth-of-type(7n) { --fairy-tape-accent: #c99aff; }
+html.cheng-hdd body :is(#stage-sidebar, #stage-slideover-sidebar, #sidebar, [data-testid="sidebar"]) a[href^="/c/"]:is(:hover, [aria-current="page"])::before {
+  outline: 1px solid var(--fairy-tape-accent, #f5db32);
+  outline-offset: -1px;
+}

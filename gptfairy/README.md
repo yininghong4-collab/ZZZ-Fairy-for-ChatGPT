@@ -24,3 +24,9 @@ The base theme no longer requires a specific composer or main element to activat
 Cinematic typography using local system fonts, orange voice control, animated filmstrip borders, white text and rainbow emphasis. Browser compatibility remains under testing.
 
 To update an unpacked installation, extract the latest repository ZIP, copy the contents of its gptfairy folder over the existing local gptfairy folder, reload the extension at chrome://extensions/ and refresh ChatGPT. Keep the original installation path to retain local settings where possible.
+
+## 0.8.0
+- Restored an original, locally rendered wallpaper and compact CRT on the home view.
+- The conversation CRT stays fixed at the right edge at supported widths. It yields space on narrow windows and when ChatGPT Canvas is open.
+- Animated film rails track the chat area as the sidebar opens or closes. The motion preference and system reduced-motion setting pause both rails.
+- Composer styling follows the active input and its dock when ChatGPT replaces them. The extension keeps ChatGPT's original send, stop, upload, and voice controls.
